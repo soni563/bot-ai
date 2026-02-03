@@ -1,5 +1,5 @@
 {
-  "mongoURI": "",
+  "mongoURI": "mongodb+srv://roysujoy1477_db_user:T9W2ktzDnYhOwQpj@cluster0.scli2ls.mongodb.net/?appName=Cluster0",
   "ownerID": "100072360777067",
   "adminIDs": [
     "100037743553265",
